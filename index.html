@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Weather</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.min.css"
+        integrity="sha512-DxV+EoADOkOygM4IR9yXP8Sb2qwgidEmeqAEmDKIOfPRQZOWbXCzLC6vjbZyy0vPisbH2SyW27+ddLVCN+OMzQ=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+<body>
+<div class="weatherApp">
+    <div class="searchContainer">
+        <input type="text" name="" id="cityInput" placeholder="Seach city......">
+        <button class="searchBtn"><i class="fa fa-search"></i></button>
+        <button class="locationBtn"><i class="fa-solid fa-location-arrow"></i></button>
+    </div>
+<div class="weatherDisplay">
+    <div class="currentWeather">
+    <div class="weatherMain">
+        <div class="location" id="location">Ben Arous, Tunisia</div>
+        <div class="date" id="date">Monday, Aug 24</div>
+        <div class="temperature" id="temperature">18°C</div>
+        <div class="condition" id="condition">Partly cloudy</div>
+    </div>
+    <div class="weathericon">
+        <img src="" alt="weather icon" id="weatherIcon">
+    </div>
+    </div>
+    <div class="weatherDetails">
+        <div class="detail">
+            <i class="fa-solid fa-temperature-high"></i>
+            <span id="feelsLike">Feels like: 22°C</span>
+        </div>
+        <div class="detail">
+            <i class="fas fa-tint"></i>
+            <span id="humidity">Humidity: 65%</span>
+        </div>
+        <div class="detail">
+            <i class="fa-solid fa-wind"></i>
+            <span id="wind">Wind: 12 km/h </span>
+        </div>
+    </div>
+    <div class="forecast" id="forecast"></div>
+</div>
+    <div class="loading" id="loading">
+        <div class="loader"></div>
+        <p>loading weather data...</p>
+    </div>
+    </div>
+</body>
+<script src="script.js"></script>
+</html>
